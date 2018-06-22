@@ -1,1 +1,0 @@
-This is a sidebar - OR IS IT?
