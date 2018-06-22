@@ -1,1 +1,1 @@
-# Sidebar text# 
+It's actually a page
