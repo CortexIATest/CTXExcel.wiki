@@ -1,1 +1,1 @@
-Welcome to the CTXExcel wiki!
+<a href="https://www.cortex.co.uk/" target="_blank"><img src="https://github.com/CortexIATest/CTXImages/blob/master/Cortex-350-120.png" alt="Welcome to Cortex!" width="350" height="120" border="0"></a>
